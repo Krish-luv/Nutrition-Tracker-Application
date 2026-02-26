@@ -37,7 +37,7 @@ MYSQL_USER=root
 MYSQL_PASSWORD=yourpassword
 MYSQL_DB=nutrition_tracker/your_db
 
-4. Run `schema.sql` in MySQL Workbench to create the tables
+4. Create the MySql tables.
 5. Start the app -> python app.py
 6. Open your browser and go to `http://127.0.0.1:5000/'
 

@@ -1,0 +1,124 @@
+{% extends 'base.html' %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="dashboard-container">
+
+    <h2>📊 Today's Summary</h2>
+
+    <div class="dashboard-grid">
+
+        <h2>📊 Good day, {{ session.username }} 👋</h2>
+        <p style="color:#666; margin-bottom:1.5rem;">Here's your health summary for today.</p>
+
+        <!-- LEFT COLUMN — BMI + Graph -->
+        <div>
+
+            <!-- BMI -->
+            <div class="card">
+                <h3>⚖️ BMI</h3>
+                <div class="bmi-value" id="bmi-value">--</div>
+                <div class="bmi-category" id="bmi-category"></div>
+            </div>
+
+            <!-- Monthly Graph -->
+            <div class="card">
+                <h3>📈 Monthly Overview</h3>
+                <div class="graph-tabs">
+                    <button onclick="showGraph('calories')" class="tab-btn active" id="tab-calories">Calories</button>
+                    <button onclick="showGraph('water')"    class="tab-btn"        id="tab-water">Water</button>
+                    <button onclick="showGraph('sleep')"    class="tab-btn"        id="tab-sleep">Sleep</button>
+                </div>
+                <canvas id="monthly-chart" height="150"></canvas>
+            </div>
+
+        </div>
+
+        <!-- RIGHT COLUMN — Daily Metrics -->
+        <div>
+
+            <!-- Calories -->
+            <div class="card">
+                <h3>🔥 Calories</h3>
+                <div class="progress-info">
+                    <span id="calories-consumed">0</span> /
+                    <span id="calories-target">0</span> kcal
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="calories-bar"></div>
+                </div>
+                <span class="status" id="calories-status"></span>
+            </div>
+
+            <!-- Protein -->
+            <div class="card">
+                <h3>💪 Protein</h3>
+                <div class="progress-info">
+                    <span id="protein-consumed">0</span> /
+                    <span id="protein-target">0</span> g
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="protein-bar"></div>
+                </div>
+                <span class="status" id="protein-status"></span>
+            </div>
+
+            <!-- Carbs -->
+            <div class="card">
+                <h3>🍞 Carbs</h3>
+                <div class="progress-info">
+                    <span id="carbs-consumed">0</span> /
+                    <span id="carbs-target">0</span> g
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="carbs-bar"></div>
+                </div>
+                <span class="status" id="carbs-status"></span>
+            </div>
+
+            <!-- Fats -->
+            <div class="card">
+                <h3>🧈 Fats</h3>
+                <div class="progress-info">
+                    <span id="fats-consumed">0</span> /
+                    <span id="fats-target">0</span> g
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="fats-bar"></div>
+                </div>
+                <span class="status" id="fats-status"></span>
+            </div>
+
+            <!-- Water -->
+            <div class="card">
+                <h3>💧 Water</h3>
+                <div class="progress-info">
+                    <span id="water-consumed">0</span> /
+                    <span id="water-target">0</span> ml
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="water-bar"></div>
+                </div>
+                <span class="status" id="water-status"></span>
+            </div>
+
+            <!-- Sleep -->
+            <div class="card">
+                <h3>😴 Sleep</h3>
+                <div class="progress-info">
+                    <span id="sleep-hours">0</span> / 8 hrs
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="sleep-bar"></div>
+                </div>
+                <span class="status" id="sleep-status"></span>
+                <span id="sleep-quality"></span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+{% endblock %}

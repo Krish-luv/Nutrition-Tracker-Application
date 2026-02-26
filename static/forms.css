@@ -1,0 +1,135 @@
+/* ── Reset ── */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ── Form Container ── */
+.form-container {
+    max-width: 480px;
+    margin: 3rem auto;
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,.08);
+}
+
+.form-container h2 {
+    margin-bottom: 0.5rem;
+    color: #111;
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+    position: relative;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #111;
+}
+
+input, select {
+    width: 100%;
+    padding: 1rem 1.2rem;
+    border: 1.5px solid #ccc;
+    border-radius: 8px;
+    font-size: 1.05rem;
+    outline: none;
+    background: white;
+    color: #111;
+}
+
+input:focus, select:focus {
+    border-color: #111;
+}
+
+button {
+    width: 100%;
+    padding: 1.1rem;
+    background: #111;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+
+button:hover { background: #333; }
+
+.form-container p {
+    text-align: center;
+    margin-top: 1.2rem;
+    font-size: 1rem;
+    color: #555;
+}
+
+.form-container a {
+    color: #2e7d32;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ── Login Page ── */
+.login-page {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+    gap: 0;
+}
+
+/* Left — pure image */
+.login-image {
+    flex: 1;
+    background-image:
+        url('https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=1200');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Right — form */
+.login-form-side {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    padding: 0;
+}
+
+.login-form-side .form-container {
+    width: 100%;
+    max-width: 480px;
+    box-shadow: none;
+    background: white;
+    padding: 3.5rem;
+    border-radius: 0;
+    text-align: center;
+}
+
+/* Brand */
+.login-brand {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #2e7d32;
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+/* Subtitle */
+.login-sub {
+    font-size: 1.1rem;
+    color: #888;
+    margin-bottom: 2.5rem;
+    margin-top: 0.5rem;
+}

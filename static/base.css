@@ -1,0 +1,72 @@
+/* ── Reset ── */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f5f5;
+    color: #111;
+}
+
+/* ── Navbar ── */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: #111;
+    color: white;
+    position: relative;
+}
+
+.nav-brand {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: white;
+}
+
+/* Center nav links */
+.nav-links {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.nav-links a {
+    color: #a5d6a7;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 500;
+}
+
+.nav-links a:hover { color: white; }
+
+.nav-user {
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+/* ── Flash Messages ── */
+.alert {
+    padding: 0.75rem 1.5rem;
+    margin: 1rem auto;
+    max-width: 600px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+.alert-success {
+    background: #c8e6c9;
+    color: #1b5e20;
+}
+
+.alert-error {
+    background: #ffcdd2;
+    color: #b71c1c;
+}
+
+/* ── Utility ── */
+.hidden { display: none; }

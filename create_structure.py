@@ -1,5 +1,1 @@
-import os
-
-path = r"C:\Users\beNan\PycharmProjects\Nutrition_Tracker_app\routes\analytics.py"
-open(path, 'w').close()
-print("Created: routes/analytics.py")
+#This file is used to create/edit/update/delete file structure using python scripts.

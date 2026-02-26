@@ -5,6 +5,7 @@ A simple web app to help you track what you eat, how much you drink, and how wel
 ## What it does
 
 1.You log your meals, water intake, and sleep each day. The app calculates how close you are to your personal daily targets and shows your progress over the past month.
+
 2.Your targets are not generic — they are calculated from your age, weight, height, and goal when you register.
 
 ### Features
